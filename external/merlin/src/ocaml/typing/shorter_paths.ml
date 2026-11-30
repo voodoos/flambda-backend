@@ -86,8 +86,7 @@ module Out_type = struct
       | Some _ -> penalty_size
 end
 
-let ident_scope id =
-  if Ident.is_predef id then Ident.highest_scope else Ident.scope id
+let ident_scope id = Ident.scope id
 
 (* Adapted from out_type. Same weight but we favorize predefs.
 

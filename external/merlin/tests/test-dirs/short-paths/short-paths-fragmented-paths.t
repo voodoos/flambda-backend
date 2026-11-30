@@ -47,7 +47,7 @@ Some variation on partial opening
 
   $ $MERLIN single type-enclosing -short-paths -position 14:5 -filename sample.ml < sample.ml \
   > | jq .value[0].type -r
-  string -> string -> c * c
+  t -> t -> c * c
 
   $ cat > sample.ml <<EOF
   > module A = struct
